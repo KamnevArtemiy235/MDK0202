@@ -1,0 +1,68 @@
+риск
+MFA
+JWT
+Message Queue
+Apache
+GraphQL
+мандарин
+Consumer Driven Contract
+клюква
+Fingerprint
+Windows Hello
+киви
+перец
+WebAuthn
+Elasticsearch
+помело
+Jaeger
+тест
+паттерн
+Grafana
+баклажан
+салакка
+рефакторинг
+JUnit
+Clean Code
+тамаринд
+Hibernate
+HTTPS
+помидор
+шпинат
+личи
+Redis
+саподилла
+встреча
+Spring Boot
+TOTP
+джекфрут
+чечевица
+кейс
+сотрудничество
+лайм
+принцип
+огурец
+апельсин
+хурма
+брусника
+изюм
+финики
+Key
+маракуйя
+спринт
+задача
+HTTP
+MySQL
+Pipeline
+стресс
+авокадо
+команда
+фасоль
+чеснок
+Kerberos
+планирование
+переговоры
+Security Key
+LDAP
+REST
+технический долг
+API
